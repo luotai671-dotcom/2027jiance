@@ -1,0 +1,67 @@
+{
+  "siteDomain": "https://2027jichangjcz.mom",
+  "brandName": "机场测评站",
+  "tgContact": "@ace668811",
+  "clusters": [
+    {
+      "cluster": "核心推荐与排行榜",
+      "primaryUrl": "/rankings/",
+      "intent": "Commercial Investigation",
+      "keywords": ["机场推荐", "机场排行", "机场排名", "机场排行榜", "稳定机场", "靠谱机场", "好用的机场", "梯子推荐", "科学上网"]
+    },
+    {
+      "cluster": "高性价比与免费替代",
+      "primaryUrl": "/pricing/",
+      "intent": "Transactional / Price Comparison",
+      "keywords": ["便宜机场", "低价机场", "性价比机场", "免费梯子", "免费VPN", "月付机场", "机场价格对比", "机场优惠码"]
+    },
+    {
+      "cluster": "品牌横向对比与决策工具",
+      "primaryUrl": "/compare/",
+      "intent": "Commercial Comparison",
+      "keywords": ["机场对比", "品牌对比", "闪电鼠对比大佬云", "IEPL机场对比", "IPLC机场对比"]
+    },
+    {
+      "cluster": "预算与套餐计算器",
+      "primaryUrl": "/tools/",
+      "intent": "Interactive Decision Tool",
+      "keywords": ["机场套餐推荐", "机场流量计算", "预算选机场", "机场匹配工具"]
+    },
+    {
+      "cluster": "品牌深度评测库",
+      "primaryUrl": "/reviews/",
+      "intent": "Brand Search & Review",
+      "keywords": ["机场评测", "闪电鼠机场", "大佬云机场", "榴莲云机场", "神行加速", "云界线", "环球梯", "极连云", "光速云"]
+    },
+    {
+      "cluster": "客户端与软件教程",
+      "primaryUrl": "/clients/",
+      "intent": "Informational / How-To",
+      "keywords": ["Clash Verge Rev", "Mihomo", "Shadowrocket", "v2rayN", "v2rayNG", "sing-box", "客户端兼容性", "机场客户端推荐"]
+    },
+    {
+      "cluster": "线路与协议百科",
+      "primaryUrl": "/tech/",
+      "intent": "Informational / Entity Knowledge",
+      "keywords": ["IEPL机场", "IPLC机场", "VLESS协议", "BGP中转", "IEPL与IPLC区别", "流量倍率"]
+    },
+    {
+      "cluster": "AI 与流媒体场景",
+      "primaryUrl": "/scenarios/",
+      "intent": "Scenario / Use Case",
+      "keywords": ["ChatGPT机场", "Claude机场", "Gemini机场", "Netflix机场", "YouTube加速", "TikTok网络"]
+    },
+    {
+      "cluster": "新手指南与故障排查",
+      "primaryUrl": "/guides/",
+      "intent": "Tutorial / Troubleshooting",
+      "keywords": ["机场使用教程", "订阅导入", "TUN模式", "节点超时", "订阅失败", "机场连接不上"]
+    },
+    {
+      "cluster": "风险预警与安全避坑",
+      "primaryUrl": "/risks/",
+      "intent": "Trust & Risk Assessment",
+      "keywords": ["机场跑路", "机场避坑", "免费机场风险", "月付安全策略", "VPN与机场区别"]
+    }
+  ]
+}

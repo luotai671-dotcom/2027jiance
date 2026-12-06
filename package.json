@@ -1,0 +1,20 @@
+{
+  "name": "vpnfree-biz-jichang",
+  "version": "1.0.0",
+  "private": true,
+  "description": "机场测评站 (2027jichangjcz.mom) - 中文机场推荐、品牌数据库、深度评测、客户端教程与消费决策平台",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs && npx pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "indexnow:push": "node scripts/indexnow-push.mjs",
+    "docs:build:push": "npm run docs:build && npm run indexnow:push",
+    "docs:preview": "vitepress preview docs"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.3"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0"
+  }
+}

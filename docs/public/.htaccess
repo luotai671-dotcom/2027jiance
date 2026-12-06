@@ -1,0 +1,62 @@
+# Apache Static Deployment Configuration for 2027jichangjcz.mom
+Options -Indexes +FollowSymLinks
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# 302 Affiliate Isolation Redirects (/go/<id>)
+RewriteRule ^go/shandianshu/?$ "https://chenpin.shandianshuaff.com/#/?code=m28TvPVX" [R=302,NE,L]
+RewriteRule ^go/dalaoyun/?$ "https://chenpin01.dalaoyunaff.com/#/?code=GQ6CL6Km" [R=302,NE,L]
+RewriteRule ^go/liulianyun/?$ "https://chenpingan.liulianyunaff.com/#/?code=7pdjs9zt" [R=302,NE,L]
+RewriteRule ^go/shenxing/?$ "https://chenpingan01.shenxingaff.com/#/?code=RZ48f9wP" [R=302,NE,L]
+RewriteRule ^go/yunjiexian/?$ "https://chenpinga.yunjiexianaff.com/#/?code=rTCMGvQT" [R=302,NE,L]
+RewriteRule ^go/huanqiuti/?$ "https://chenpingan01.huanqiutiaff.com/#/?code=FGCcYdFo" [R=302,NE,L]
+RewriteRule ^go/jilianyun/?$ "https://haozevpn.jlyvipaff.com/#/?code=6h2TMD5b" [R=302,NE,L]
+RewriteRule ^go/guangsuyun/?$ "https://hu8jnfv.gsyvipaff.com/#/?code=vELLETdq" [R=302,NE,L]
+RewriteRule ^go/yinxingren/?$ "https://lw.invisibleaff.com/#/?code=8msgQBgl" [R=302,NE,L]
+RewriteRule ^go/feiv/?$ "https://xz.flyvaff.com/#/?code=MfoDYZhb" [R=302,NE,L]
+RewriteRule ^go/shanyue/?$ "https://koolykh88.flashleapaff.com/#/?code=vIqdvntr" [R=302,NE,L]
+RewriteRule ^go/lingdongyun/?$ "https://xv.lingdongaff.com/#/?code=o90hdEVFl" [R=302,NE,L]
+RewriteRule ^go/tiziyun/?$ "https://hz.ladderaff.com/#/?code=F0toRraB" [R=302,NE,L]
+RewriteRule ^go/muguang/?$ "https://njn.twilightaff.com/#/?code=AwUDlUfF" [R=302,NE,L]
+RewriteRule ^go/langwang/?$ "https://sa.wavenetaff.com/#/?code=SYKgKyc7" [R=302,NE,L]
+RewriteRule ^go/guangnianti/?$ "https://gnt001.gntvipaff.cc/#/?code=rN3ybxa7" [R=302,NE,L]
+RewriteRule ^go/bianyuanjiedian/?$ "https://wep.edgenovaaff.com/#/?code=papME7sh" [R=302,NE,L]
+RewriteRule ^go/sujie/?$ "https://pygllc.speedworldaff.cc/#/?code=ll8LjYBJ" [R=302,NE,L]
+
+# X-Robots-Tag for redirect endpoints
+<FilesMatch "^go\.html$">
+  Header set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet"
+</FilesMatch>
+
+# Clean URLs: serve .html without extension
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^(.*)$ $1.html [L]
+
+# Custom 404
+ErrorDocument 404 /404.html
+
+# Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json application/xml
+</IfModule>
+
+# Browser Caching
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 1 hour"
+  ExpiresByType text/css "access plus 30 days"
+  ExpiresByType application/javascript "access plus 30 days"
+  ExpiresByType application/json "access plus 1 day"
+  ExpiresByType image/svg+xml "access plus 30 days"
+</IfModule>
+
+# Security Headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

@@ -1,0 +1,760 @@
+[
+  {
+    "id": "shandianshu",
+    "rank": 1,
+    "featured": true,
+    "name": "闪电鼠",
+    "slug": "shandianshu",
+    "tagline": "站长主推｜IEPL+内网专线高性价比入门与主力之选",
+    "inviteCode": "m28TvPVX",
+    "coupon": "sd88",
+    "startingPrice": 8,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IEPL+内网专线",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/shandianshu",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "新手入门",
+      "性价比主力",
+      "日常办公",
+      "AI工具",
+      "流媒体"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Stash",
+      "sing-box",
+      "Karing"
+    ],
+    "pros": [
+      "8元/月低门槛起步，叠加优惠码 sd88 性价比突出",
+      "采用 IEPL+内网专线架构，兼顾传输稳定性与抗干扰能力",
+      "原生支持 VLESS 协议，主流 Mihomo/sing-box/Shadowrocket 客户端全兼容"
+    ],
+    "cautions": [
+      "当前页面未附带晚高峰实测测速图，购买前建议先选月付小额体验",
+      "含推广链接，通过链接注册可能为本站带来佣金"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=shandianshu"
+  },
+  {
+    "id": "dalaoyun",
+    "rank": 2,
+    "featured": false,
+    "name": "大佬云",
+    "slug": "dalaoyun",
+    "tagline": "8元起 IEPL 专线机场｜均衡稳定型热门选择",
+    "inviteCode": "GQ6CL6Km",
+    "coupon": "dly88",
+    "startingPrice": 8,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IEPL",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/dalaoyun",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "性价比主力",
+      "多设备日常",
+      "AI工具",
+      "流媒体"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Stash",
+      "sing-box",
+      "Karing"
+    ],
+    "pros": [
+      "8元/月起即可体验 IEPL 专线节点，预算友好",
+      "提供专属优惠码 dly88，新用户注册成本更低",
+      "支持 VLESS 协议，适配 Clash Verge Rev 与 Shadowrocket 等现代客户端"
+    ],
+    "cautions": [
+      "本站实测测速与流媒体解锁截图待补充，建议先按月订阅测试本地运营商适配度"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=dalaoyun"
+  },
+  {
+    "id": "liulianyun",
+    "rank": 3,
+    "featured": false,
+    "name": "榴莲云",
+    "slug": "liulianyun",
+    "tagline": "8元起 IEPL 专线｜轻量化高性价比备选",
+    "inviteCode": "7pdjs9zt",
+    "coupon": "ll88",
+    "startingPrice": 8,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IEPL",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/liulianyun",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "学生党",
+      "低预算",
+      "备用机场",
+      "日常浏览"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "sing-box",
+      "Karing"
+    ],
+    "pros": [
+      "8元/月起低价切入 IEPL 专线梯队，适合学生与轻中度用户",
+      "优惠码 ll88 可进一步降低首购门槛",
+      "VLESS 协议接入简便，跨平台客户端覆盖完善"
+    ],
+    "cautions": [
+      "暂缺晚高峰丢包率与 4K 流媒体实测报告，建议月付验证"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=liulianyun"
+  },
+  {
+    "id": "shenxing",
+    "rank": 4,
+    "featured": false,
+    "name": "神行加速",
+    "slug": "shenxing",
+    "tagline": "15元起 IEPL 专线｜中端稳定办公与高频使用定位",
+    "inviteCode": "RZ48f9wP",
+    "coupon": "sx0077",
+    "startingPrice": 15,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IEPL",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/shenxing",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "远程办公",
+      "AI工具",
+      "中重度流量",
+      "流媒体"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Stash",
+      "sing-box"
+    ],
+    "pros": [
+      "15元/月起步定位中端实用档，避开超低价拥挤区间",
+      "IEPL 专线配合 VLESS 协议，适合需要长期稳定连接的用户",
+      "支持优惠码 sx0077 抵扣"
+    ],
+    "cautions": [
+      "暂无第三方实测延迟数据，建议结合自身宽带环境试用月付套餐"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=shenxing"
+  },
+  {
+    "id": "yunjiexian",
+    "rank": 5,
+    "featured": false,
+    "name": "云界线",
+    "slug": "yunjiexian",
+    "tagline": "15元起 IEPL 专线｜面向稳定性与多端协同的中端方案",
+    "inviteCode": "rTCMGvQT",
+    "coupon": "yjx888",
+    "startingPrice": 15,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IEPL",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/yunjiexian",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "日常办公",
+      "AI工具",
+      "跨平台使用",
+      "流媒体"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Stash",
+      "sing-box",
+      "Karing"
+    ],
+    "pros": [
+      "15元/月起，提供 IEPL 专线与 VLESS 协议支持",
+      "可使用优惠码 yjx888 获取折扣",
+      "兼容 Windows、macOS、iOS 与 Android 主流第三方客户端"
+    ],
+    "cautions": [
+      "实测带宽与节点地区明细待进一步核验补充"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=yunjiexian"
+  },
+  {
+    "id": "huanqiuti",
+    "rank": 6,
+    "featured": false,
+    "name": "环球梯",
+    "slug": "huanqiuti",
+    "tagline": "8元起内网专线+IEPL｜入门级双专线架构选择",
+    "inviteCode": "FGCcYdFo",
+    "coupon": "hq66",
+    "startingPrice": 8,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "内网专线+IEPL",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/huanqiuti",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "低预算",
+      "新手入门",
+      "备用机场",
+      "日常浏览"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "8元/月起步即标注内网专线+IEPL，价格竞争力强",
+      "优惠码 hq66 可用，适合作为主力或低成本备用机场",
+      "支持 VLESS 协议，导入订阅流程标准化"
+    ],
+    "cautions": [
+      "具体节点数量与晚高峰速率暂无实测截图，建议月付先行验证"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=huanqiuti"
+  },
+  {
+    "id": "jilianyun",
+    "rank": 7,
+    "featured": false,
+    "name": "极连云",
+    "slug": "jilianyun",
+    "tagline": "18元起 IEPL 专线｜中高端日常与 AI 场景备选",
+    "inviteCode": "6h2TMD5b",
+    "coupon": "jly888",
+    "startingPrice": 18,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IEPL",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/jilianyun",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "AI工具",
+      "远程办公",
+      "中重度使用",
+      "流媒体"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Stash",
+      "sing-box"
+    ],
+    "pros": [
+      "18元/月起定价，IEPL 专线配合 VLESS 协议",
+      "提供优惠码 jly888，适合注重连接稳定性的用户",
+      "适配桌面与移动端主流 VLESS/Mihomo 客户端"
+    ],
+    "cautions": [
+      "缺少实测测速报告与退款政策明细，建议先月付体验"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=jilianyun"
+  },
+  {
+    "id": "guangsuyun",
+    "rank": 8,
+    "featured": false,
+    "name": "光速云",
+    "slug": "guangsuyun",
+    "tagline": "15元起 IPLC 专线｜主打低延迟跨境专线传输",
+    "inviteCode": "vELLETdq",
+    "coupon": "",
+    "startingPrice": 15,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IPLC 专线",
+    "lineCategory": "IPLC",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/guangsuyun",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "低延迟需求",
+      "IPLC专线体验",
+      "办公加速",
+      "流媒体"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "15元/月起即可使用 IPLC 专线架构，价格在 IPLC 梯队中较为亲民",
+      "支持 VLESS 协议，主流代理软件均可直接导入订阅"
+    ],
+    "cautions": [
+      "当前暂无公开优惠码",
+      "实测延迟与丢包率待补充，建议按月购买测试"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=guangsuyun"
+  },
+  {
+    "id": "yinxingren",
+    "rank": 9,
+    "featured": false,
+    "name": "隐形人",
+    "slug": "yinxingren",
+    "tagline": "24元起 IPLC 专线｜中高端专线定位",
+    "inviteCode": "8msgQBgl",
+    "coupon": "yxr888",
+    "startingPrice": 24,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IPLC 专线",
+    "lineCategory": "IPLC",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/yinxingren",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "进阶用户",
+      "IPLC专线",
+      "AI办公",
+      "流媒体"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "Shadowrocket",
+      "Stash",
+      "sing-box"
+    ],
+    "pros": [
+      "采用 IPLC 专线与 VLESS 协议，定位中高端稳健体验",
+      "支持优惠码 yxr888 抵扣"
+    ],
+    "cautions": [
+      "起步价 24元/月相对偏高，适合对价格敏感度较低且偏好 IPLC 专线的用户"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=yinxingren"
+  },
+  {
+    "id": "feiv",
+    "rank": 10,
+    "featured": false,
+    "name": "飞V",
+    "slug": "feiv",
+    "tagline": "25元起 IEPL 专线｜中高端带宽定位",
+    "inviteCode": "MfoDYZhb",
+    "coupon": "fly1111",
+    "startingPrice": 25,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IEPL",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/feiv",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "重度使用",
+      "办公稳定",
+      "AI工具"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "IEPL 专线配合 VLESS 协议，面向中高端需求",
+      "提供优惠码 fly1111"
+    ],
+    "cautions": [
+      "起步价 25元/月，暂缺实测带宽对比数据"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=feiv"
+  },
+  {
+    "id": "shanyue",
+    "rank": 11,
+    "featured": false,
+    "name": "闪跃",
+    "slug": "shanyue",
+    "tagline": "24元起 IEPL 专线｜支持 VLESS 的中高端方案",
+    "inviteCode": "vIqdvntr",
+    "coupon": "shanyue",
+    "startingPrice": 24,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IEPL",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/shanyue",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "进阶用户",
+      "日常办公",
+      "流媒体"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "IEPL 专线架构与 VLESS 协议",
+      "提供优惠码 shanyue"
+    ],
+    "cautions": [
+      "24元/月起步，性价比不如排名前列的 8–15元 IEPL 品牌，建议结合具体套餐流量对比"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=shanyue"
+  },
+  {
+    "id": "lingdongyun",
+    "rank": 12,
+    "featured": false,
+    "name": "灵动云",
+    "slug": "lingdongyun",
+    "tagline": "20元起 IPLC 专线｜均衡价位专线机场",
+    "inviteCode": "o90hdEVFl",
+    "coupon": "ld888",
+    "startingPrice": 20,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IPLC 专线",
+    "lineCategory": "IPLC",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/lingdongyun",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "IPLC专线",
+      "日常办公",
+      "AI工具"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "20元/月起提供 IPLC 专线与 VLESS 协议",
+      "支持优惠码 ld888"
+    ],
+    "cautions": [
+      "实测速度与解锁矩阵待补充"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=lingdongyun"
+  },
+  {
+    "id": "tiziyun",
+    "rank": 13,
+    "featured": false,
+    "name": "梯子云",
+    "slug": "tiziyun",
+    "tagline": "25元起 IPLC 专线｜稳健型专线选择",
+    "inviteCode": "F0toRraB",
+    "coupon": "2hy85",
+    "startingPrice": 25,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IPLC 专线",
+    "lineCategory": "IPLC",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/tiziyun",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "IPLC专线",
+      "办公备选"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "IPLC 专线与 VLESS 协议支持",
+      "可用优惠码 2hy85"
+    ],
+    "cautions": [
+      "25元/月起步门槛较高，需关注套餐流量配额"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=tiziyun"
+  },
+  {
+    "id": "muguang",
+    "rank": 14,
+    "featured": false,
+    "name": "暮光加速",
+    "slug": "muguang",
+    "tagline": "20元起 IPLC 专线｜支持 VLESS 协议",
+    "inviteCode": "AwUDlUfF",
+    "coupon": "mm88",
+    "startingPrice": 20,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IPLC 专线",
+    "lineCategory": "IPLC",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/muguang",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "IPLC专线",
+      "日常使用"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "20元/月起提供 IPLC 专线",
+      "优惠码 mm88 可用于新购折扣"
+    ],
+    "cautions": [
+      "暂缺晚高峰实测数据"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=muguang"
+  },
+  {
+    "id": "langwang",
+    "rank": 15,
+    "featured": false,
+    "name": "浪网",
+    "slug": "langwang",
+    "tagline": "30元起 IPLC 专线｜高门槛专线服务",
+    "inviteCode": "SYKgKyc7",
+    "coupon": "lw888",
+    "startingPrice": 30,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IPLC 专线",
+    "lineCategory": "IPLC",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/langwang",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "高预算专线",
+      "重度流量"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "IPLC 专线架构与 VLESS 协议",
+      "提供优惠码 lw888"
+    ],
+    "cautions": [
+      "30元/月为收录品牌中最高起步价，购买前建议核对大流量套餐性价比"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=langwang"
+  },
+  {
+    "id": "guangnianti",
+    "rank": 16,
+    "featured": false,
+    "name": "光年梯",
+    "slug": "guangnianti",
+    "tagline": "7元起 IEPL 专线｜收录榜单最低月付门槛",
+    "inviteCode": "rN3ybxa7",
+    "coupon": "",
+    "startingPrice": 7,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IEPL",
+    "lineCategory": "IEPL",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/guangnianti",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "极致低预算",
+      "学生党",
+      "备用机场"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "7元/月起，为当前收录 18 家品牌中最低起步价",
+      "标注 IEPL 专线与 VLESS 协议，适合低成本试错或备用"
+    ],
+    "cautions": [
+      "暂无优惠码",
+      "超低价位段需关注晚高峰并发表现，建议先月付验证"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=guangnianti"
+  },
+  {
+    "id": "bianyuanjiedian",
+    "rank": 17,
+    "featured": false,
+    "name": "边缘节点",
+    "slug": "bianyuanjiedian",
+    "tagline": "22元起 VLESS 架构节点服务",
+    "inviteCode": "papME7sh",
+    "coupon": "xk808",
+    "startingPrice": 22,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "VLESS",
+    "lineCategory": "直连/中转",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/bianyuanjiedian",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "常规代理",
+      "VLESS测试"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "原生 VLESS 协议，支持主流新内核客户端",
+      "提供优惠码 xk808"
+    ],
+    "cautions": [
+      "公开参数未明确标注 IEPL/IPLC 专线属性，且 22元/月起步价偏高，建议先核实线路细节"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=bianyuanjiedian"
+  },
+  {
+    "id": "sujie",
+    "rank": 18,
+    "featured": false,
+    "name": "速界",
+    "slug": "sujie",
+    "tagline": "15元起 IPLC 专线｜中端价位专线备选",
+    "inviteCode": "ll8LjYBJ",
+    "coupon": "sujie80",
+    "startingPrice": 15,
+    "currency": "CNY",
+    "billingCycle": "月付起步",
+    "lineType": "IPLC 专线",
+    "lineCategory": "IPLC",
+    "protocol": "VLESS",
+    "reviewPath": "/reviews/sujie",
+    "evidenceStatus": "official_params_pending_speedtest",
+    "evidenceLabel": "已核验官方参数｜实测测速待补充",
+    "scenarios": [
+      "IPLC专线",
+      "日常使用",
+      "备选方案"
+    ],
+    "clients": [
+      "Clash Verge Rev",
+      "Mihomo",
+      "v2rayN",
+      "Shadowrocket",
+      "sing-box"
+    ],
+    "pros": [
+      "15元/月起提供 IPLC 专线，价格在 IPLC 类目中具备一定竞争力",
+      "可用优惠码 sujie80 享受折扣"
+    ],
+    "cautions": [
+      "暂缺实测测速数据，建议月付体验"
+    ],
+    "lastUpdated": "2026-12-05",
+    "goUrl": "/go.html?id=sujie"
+  }
+]

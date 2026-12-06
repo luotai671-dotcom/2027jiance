@@ -1,0 +1,28 @@
+name: Build and IndexNow Push
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build VitePress & Pagefind
+        run: npm run docs:build
+
+      - name: Push sitemap URLs to IndexNow
+        run: npm run indexnow:push

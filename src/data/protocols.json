@@ -1,0 +1,56 @@
+[
+  {
+    "id": "iepl",
+    "name": "IEPL (International Ethernet Private Line)",
+    "category": "专线传输",
+    "latencyLevel": "极低（通常直达落地端，不受公网拥堵影响）",
+    "stability": "高",
+    "costLevel": "中高（本榜单 7–25 元/月均有覆盖）",
+    "summary": "国际以太网专线，通过运营商二层/三层内网专线跨境传输，不过公网 GFW 国际出口，晚高峰丢包率显著低于普通公网中转。"
+  },
+  {
+    "id": "iplc",
+    "name": "IPLC (International Private Leased Circuit)",
+    "category": "专线传输",
+    "latencyLevel": "极低",
+    "stability": "高",
+    "costLevel": "中高（本榜单 15–30 元/月）",
+    "summary": "国际私用出租线路，点对点物理或虚拟专网通道，具备抗阻断与低抖动特性，适合对稳定性要求高的办公与流媒体用户。"
+  },
+  {
+    "id": "bgp-transit",
+    "name": "BGP 多线中转",
+    "category": "公网中转",
+    "latencyLevel": "中低（依赖国内入口机房质量）",
+    "stability": "中高",
+    "costLevel": "中低",
+    "summary": "利用国内三网 BGP 机房作为入口转发至境外节点，成本低于 IEPL/IPLC，但在极端网络波动期稳定性略逊于纯专线。"
+  },
+  {
+    "id": "vless",
+    "name": "VLESS 协议",
+    "category": "传输协议",
+    "latencyLevel": "极快（无冗余加密开销）",
+    "stability": "高",
+    "costLevel": "通用开源协议",
+    "summary": "Xray-core 主导的轻量级无状态代理协议，配合 TLS/Reality 或专线隧道使用，转发效率高、客户端生态完善。"
+  },
+  {
+    "id": "trojan",
+    "name": "Trojan 协议",
+    "category": "传输协议",
+    "latencyLevel": "快",
+    "stability": "高",
+    "costLevel": "通用开源协议",
+    "summary": "将代理流量伪装为标准 HTTPS (TLS 443 端口) 流量，兼容性好，常见于老牌机场与多协议混合节点。"
+  },
+  {
+    "id": "hysteria2",
+    "name": "Hysteria 2",
+    "category": "传输协议",
+    "latencyLevel": "高丢包环境下表现优异",
+    "stability": "中高（部分运营商对 UDP 限速）",
+    "costLevel": "通用开源协议",
+    "summary": "基于 QUIC/UDP 的新一代拥塞控制协议，适合跨海高丢包直连场景，但在严格 QoS 环境下可能受 UDP 限速影响。"
+  }
+]

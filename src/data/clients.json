@@ -1,0 +1,112 @@
+[
+  {
+    "id": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "core": "Mihomo (Clash Meta)",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2", "TUIC", "VMess"],
+    "license": "开源免费 (GPL-3.0)",
+    "tunSupport": true,
+    "difficulty": "新手友好",
+    "summary": "目前桌面端最主流的开源 Clash Meta/Mihomo 客户端，界面现代，原生支持 VLESS 与 TUN 全局模式。"
+  },
+  {
+    "id": "flclash",
+    "name": "FlClash",
+    "platforms": ["Windows", "macOS", "Linux", "Android"],
+    "core": "Mihomo",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2", "VMess"],
+    "license": "开源免费",
+    "tunSupport": true,
+    "difficulty": "新手友好",
+    "summary": "基于 Flutter 与 Mihomo 内核的跨平台客户端，桌面端与安卓端体验统一。"
+  },
+  {
+    "id": "v2rayn",
+    "name": "v2rayN",
+    "platforms": ["Windows", "Linux", "macOS"],
+    "core": "Xray-core / sing-box / Mihomo",
+    "protocols": ["VLESS", "VMess", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "license": "开源免费",
+    "tunSupport": true,
+    "difficulty": "进阶推荐",
+    "summary": "Windows 经典开源代理工具，支持多内核切换，VLESS Reality 与复杂路由规则兼容性极佳。"
+  },
+  {
+    "id": "v2rayng",
+    "name": "v2rayNG",
+    "platforms": ["Android"],
+    "core": "Xray-core",
+    "protocols": ["VLESS", "VMess", "Trojan", "Shadowsocks"],
+    "license": "开源免费",
+    "tunSupport": true,
+    "difficulty": "新手友好",
+    "summary": "Android 平台轻量级经典客户端，省电稳定，对 VLESS 协议支持完善。"
+  },
+  {
+    "id": "shadowrocket",
+    "name": "Shadowrocket (小火箭)",
+    "platforms": ["iOS", "iPadOS", "macOS (Apple Silicon)"],
+    "core": "自研闭源内核",
+    "protocols": ["VLESS", "VMess", "Trojan", "Shadowsocks", "Hysteria 2", "TUIC"],
+    "license": "App Store 付费 ($2.99)",
+    "tunSupport": true,
+    "difficulty": "新手友好",
+    "summary": "iOS 端装机量最高的网络代理工具，需使用非国区 Apple ID 下载，支持一键扫描订阅与分流规则。"
+  },
+  {
+    "id": "stash",
+    "name": "Stash",
+    "platforms": ["iOS", "iPadOS", "macOS"],
+    "core": "Clash 兼容内核",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2", "VMess"],
+    "license": "App Store 付费",
+    "tunSupport": true,
+    "difficulty": "进阶推荐",
+    "summary": "Apple 生态下高度兼容 Clash YAML 规则的商业客户端，UI 精致且支持脚本覆写。"
+  },
+  {
+    "id": "sing-box",
+    "name": "sing-box",
+    "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
+    "core": "sing-box",
+    "protocols": ["VLESS", "Hysteria 2", "TUIC", "Trojan", "Shadowsocks"],
+    "license": "开源免费",
+    "tunSupport": true,
+    "difficulty": "进阶极客",
+    "summary": "高性能通用代理平台，内存占用低，多端原生支持，适合对路由规则和性能有极致要求的用户。"
+  },
+  {
+    "id": "karing",
+    "name": "Karing",
+    "platforms": ["Windows", "macOS", "Android", "iOS"],
+    "core": "sing-box",
+    "protocols": ["VLESS", "Clash订阅", "Hysteria 2", "Trojan", "Shadowsocks"],
+    "license": "开源免费",
+    "tunSupport": true,
+    "difficulty": "新手友好",
+    "summary": "基于 sing-box 内核的多平台客户端，内置分流规则集与订阅聚合功能。"
+  },
+  {
+    "id": "hiddify",
+    "name": "Hiddify",
+    "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
+    "core": "sing-box",
+    "protocols": ["VLESS", "Hysteria 2", "TUIC", "Trojan", "Shadowsocks"],
+    "license": "开源免费",
+    "tunSupport": true,
+    "difficulty": "新手友好",
+    "summary": "全平台开源客户端，界面简洁，开箱即用支持 Clash/sing-box/VLESS 订阅链接。"
+  },
+  {
+    "id": "openclash",
+    "name": "OpenClash",
+    "platforms": ["OpenWrt 路由器"],
+    "core": "Mihomo (Clash Meta)",
+    "protocols": ["VLESS", "Trojan", "Shadowsocks", "Hysteria 2"],
+    "license": "开源免费",
+    "tunSupport": true,
+    "difficulty": "路由器/软路由",
+    "summary": "OpenWrt 软路由插件，适合家庭全屋设备透明代理与统一科学上网。"
+  }
+]
